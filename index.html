@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>list to do</title>
+</head>
+<body>
+<div class="container">
+    <div class="todo-app">
+        <h1>To-Do-List</h1>
+        <div class="stat-container">
+            <div class="details">
+                <h3>keep it Up!</h3>
+                <div id="progressbar">
+                    <div id="progress"></div>
+                    </div>
+                </div>
+                <div class="stats-number">
+                    <p id="numbers">0 / 0</p>
+                </div>
+            </div>
+        <form class="input-area">
+            <input type="text" id="task-input" placeholder="add your new task" autofocus>
+            <button type="submit" id="add-task-btn"><i class="fa-solid fa-plus"></i></button>
+        </form>
+        <div class="todos-container">
+            <ul id="task-list">
+            </ul>
+            <img class="emptyImage" src="image/empty-all-tasks.cfb49f55.svg" alt="empty">
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</body>
+</html>
